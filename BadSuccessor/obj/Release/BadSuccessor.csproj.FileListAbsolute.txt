@@ -1,0 +1,7 @@
+D:\BadSuccessor-main\BadSuccessor-main\BadSuccessor\bin\Release\BadSuccessor.exe.config
+D:\BadSuccessor-main\BadSuccessor-main\BadSuccessor\bin\Release\BadSuccessor.exe
+D:\BadSuccessor-main\BadSuccessor-main\BadSuccessor\bin\Release\BadSuccessor.pdb
+D:\BadSuccessor-main\BadSuccessor-main\BadSuccessor\obj\Release\BadSuccessor.csproj.AssemblyReference.cache
+D:\BadSuccessor-main\BadSuccessor-main\BadSuccessor\obj\Release\BadSuccessor.csproj.CoreCompileInputs.cache
+D:\BadSuccessor-main\BadSuccessor-main\BadSuccessor\obj\Release\BadSuccessor.exe
+D:\BadSuccessor-main\BadSuccessor-main\BadSuccessor\obj\Release\BadSuccessor.pdb
